@@ -15,3 +15,21 @@
   - The notifications step is optional, but here you can set it to notify users of a certain role, or to send push notifications via email/SMS. Hit next.
   - On the Actions page, you can set automations that trigger when the conditions for your Action Group are met. This step is also optional. Same with the next page, Tags.
 - Once your Action Group is created, edit the Budget and add the Action Group to your conditions.
+
+### Azure Services
+- Core Services
+  - VMs
+    - Infrastructure as a Service (IaaS)
+    - Windows or Linux
+    - Can be remotely connected to via RDP or SSH
+    - Can be placed on a virtual network, arranged in "availability sets", placed behind load balancers
+  - Virtual Networking
+  - Storage
+  - Identity Services (Microsoft Entra)
+- Virtual Machine Abstractions
+  - Other services in Azure that are made up of VMs behind the scenes
+    - Azure Batch service lets you run large scale paralell jobs 
+      - Can have hundreds of VMs performing the same tasks
+    - Scale Sets allow you to automatically scale VMs in and out
+    - Containers like Azure Kubernetes Service (AKS)
+      - 
